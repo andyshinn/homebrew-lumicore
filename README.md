@@ -4,11 +4,12 @@ Homebrew tap for [Lumicore](https://github.com/andyshinn/lumicore), firmware for
 
 | Program | Install | Status |
 |---|---|---|
-| [Lumicore CLI](https://github.com/andyshinn/lumicore-cli) | `brew install --cask andyshinn/lumicore/lumicore` | Not released yet |
+| [Lumicore CLI](https://github.com/andyshinn/lumicore-cli) | `brew install --HEAD andyshinn/lumicore/lumicore` | Not released yet, so only `--HEAD` works |
 | Lumicore Desktop | | Planned |
 
-The casks are for macOS. For Linux and Windows, see the
+`--HEAD` compiles the newest code, and `brew upgrade --fetch-HEAD lumicore` updates it. After the first release, the command without
+`--HEAD` installs the latest release on macOS and Linux. For other ways to install, see the
 [CLI](https://github.com/andyshinn/lumicore-cli#install).
 
-The files in `Casks/` are written by the release of each program, so do not edit them here. Please report problems in the
+`Formula/lumicore.rb` is written by the release of the program, so do not edit it here. Please report problems in the
 repository of the program.
